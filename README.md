@@ -14,7 +14,7 @@ is part of Project Erevos by LPHL.
   Nostr. With no internet they go over Bluetooth, Wi-Fi or LoRa.
 - **Keep it to yourself:** everything on the phone is encrypted, with its own key for each space. There is a second
   password for a hidden space, a PIN for each chat and a panic button. One encrypted backup can go to a folder or to
-  your own WebDAV server, such as Nextcloud.
+  your own server, over WebDAV (such as Nextcloud) or SSH (SFTP).
 
 There is no Phone, no SMS, no Collection and no camera. If you want those, use Erevos. Erevos Lite installs beside it,
 and moving between them is done in **Settings → General → Updates**.
